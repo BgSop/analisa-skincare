@@ -13,6 +13,44 @@ from src.recommender import rekomendasikan
 
 st.set_page_config(page_title="Analisis Kulit Wajah", page_icon="🧴", layout="wide")
 
+# ── Tata letak responsif (HP, tablet, PC) ──────────────────────────────
+st.markdown(
+    """
+    <style>
+    /* PC: isi di tengah, tidak melebar berlebihan di layar besar */
+    [data-testid="stMainBlockContainer"] { max-width: 1200px; margin: 0 auto; }
+    [data-testid="stImage"] img, [data-testid="stCameraInput"] video {
+        max-width: 100%; height: auto;
+    }
+    /* Tiga kartu hasil selalu sejajar, turun baris bila tidak muat */
+    .st-key-metrik [data-testid="stHorizontalBlock"] { flex-wrap: wrap; gap: .75rem; }
+    .st-key-metrik [data-testid="stColumn"] {
+        min-width: 5.75rem !important; width: auto !important; flex: 1 1 5.75rem !important;
+    }
+    [data-testid="stMetricValue"] { font-size: clamp(1.25rem, 3.5vw, 2rem); }
+
+    /* Tablet dan HP: peta wajah, hasil, dan rutinitas disusun ke bawah */
+    @media (max-width: 1024px) {
+        .st-key-hasil > div > [data-testid="stHorizontalBlock"],
+        .st-key-hasil > [data-testid="stHorizontalBlock"] { flex-direction: column; }
+        .st-key-hasil > div > [data-testid="stHorizontalBlock"] > [data-testid="stColumn"],
+        .st-key-hasil > [data-testid="stHorizontalBlock"] > [data-testid="stColumn"] {
+            width: 100% !important; flex: 1 1 100% !important;
+        }
+        .st-key-peta [data-testid="stImage"] { max-width: 520px; margin: 0 auto; }
+    }
+
+    /* HP: jarak tepi dan ukuran judul diperkecil */
+    @media (max-width: 640px) {
+        [data-testid="stMainBlockContainer"] { padding: 3.5rem 1rem 2rem; }
+        h1 { font-size: 1.6rem !important; }
+        h3 { font-size: 1.2rem !important; }
+    }
+    </style>
+    """,
+    unsafe_allow_html=True,
+)
+
 # ── Sidebar ────────────────────────────────────────────────────────────
 with st.sidebar:
     st.header("Tentang")
@@ -68,9 +106,9 @@ if not hasil.berhasil:
     st.stop()
 
 # ── Hasil analisis ─────────────────────────────────────────────────────
-kiri, kanan = st.columns([1, 1.3])
+kiri, kanan = st.container(key="hasil").columns([1, 1.3])
 
-with kiri:
+with kiri, st.container(key="peta"):
     st.subheader("Peta region wajah")
     st.image(
         cv2.cvtColor(hasil.overlay, cv2.COLOR_BGR2RGB),
@@ -80,9 +118,9 @@ with kiri:
 
 with kanan:
     st.subheader("Hasil analisis")
-    m1, m2, m3 = st.columns(3)
+    m1, m2, m3 = st.container(key="metrik").columns(3)
     m1.metric("Jenis kulit", hasil.jenis_kulit.capitalize(),
-              f"keyakinan {hasil.kepercayaan_jenis_kulit:.0%}")
+              f"yakin {hasil.kepercayaan_jenis_kulit:.0%}")
     m2.metric("Tingkat jerawat", hasil.tingkat_jerawat.capitalize())
     m3.metric("Dugaan lesi", hasil.total_lesi)
 
