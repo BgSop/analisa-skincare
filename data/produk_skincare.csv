@@ -1,0 +1,18 @@
+id,kategori,nama_kategori_produk,bahan_aktif,kadar,cocok_jenis_kulit,cocok_kondisi,langkah,waktu_pakai,catatan,contoh_di_pasaran
+P01,pembersih,Gel cleanser salicylic acid,salicylic acid,0.5-2%,berminyak|kombinasi,jerawat|komedo,1,pagi|malam,Mulai 1x sehari lalu naikkan bertahap,isi sendiri
+P02,pembersih,Low-pH gentle cleanser,-,-,kering|normal|sensitif,-,1,pagi|malam,pH 5.5 agar sawar kulit tidak terkikis,isi sendiri
+P03,pembersih,Foaming cleanser ceramide,ceramide,-,normal|berminyak,-,1,pagi|malam,,isi sendiri
+P04,toner,Hydrating toner hyaluronic acid,hyaluronic acid,1-2%,kering|normal|kombinasi,-,2,pagi|malam,Aplikasikan pada kulit masih lembap,isi sendiri
+P05,toner,Exfoliating toner BHA,salicylic acid,2%,berminyak|kombinasi,komedo|jerawat,2,malam,Maksimal 2-3x seminggu di awal,isi sendiri
+P06,serum,Serum niacinamide + zinc,niacinamide|zinc PCA,5-10%,berminyak|kombinasi|normal,berminyak|jerawat,3,pagi|malam,Kadar di atas 10% bisa memicu iritasi pada kulit sensitif,isi sendiri
+P07,serum,Serum hyaluronic acid,hyaluronic acid,2%,kering|normal|kombinasi,kering,3,pagi|malam,Harus dikunci dengan pelembap di atasnya,isi sendiri
+P08,serum,Serum azelaic acid,azelaic acid,10%,berminyak|kombinasi|normal,jerawat|kemerahan,3,malam,Aman untuk ibu hamil (konsultasikan dahulu),isi sendiri
+P09,serum,Serum vitamin C,ascorbic acid,10-15%,normal|berminyak|kombinasi,noda_hitam,3,pagi,Simpan terhindar dari cahaya; mudah teroksidasi,isi sendiri
+P10,treatment,Adapalene gel,adapalene,0.1%,berminyak|kombinasi,jerawat,4,malam,Purging 4-8 minggu wajar. Tidak untuk kehamilan,isi sendiri
+P11,treatment,Benzoyl peroxide spot treatment,benzoyl peroxide,2.5-5%,berminyak|kombinasi|normal,jerawat,4,malam,Dapat memutihkan kain sarung bantal,isi sendiri
+P12,treatment,Retinol serum pemula,retinol,0.2-0.3%,normal|berminyak|kombinasi,komedo|tekstur,4,malam,Mulai 2x seminggu. Tidak untuk kehamilan,isi sendiri
+P13,pelembap,Gel moisturizer oil-free,-,-,berminyak|kombinasi,berminyak,5,pagi|malam,Tekstur ringan agar tidak menambah kilap,isi sendiri
+P14,pelembap,Krim ceramide + squalane,ceramide|squalane,-,kering|normal,kering,5,pagi|malam,,isi sendiri
+P15,pelembap,Barrier repair cream,ceramide|panthenol,-,kering|sensitif,kering|kemerahan,5,malam,Untuk masa pemulihan setelah iritasi aktif,isi sendiri
+P16,tabir_surya,Sunscreen gel SPF 50 PA++++,-,SPF50,berminyak|kombinasi,-,6,pagi,Reapply tiap 2-3 jam bila di luar ruangan,isi sendiri
+P17,tabir_surya,Sunscreen krim SPF 30-50,-,SPF30-50,kering|normal,-,6,pagi,Pilih formula hydrating untuk kulit kering,isi sendiri

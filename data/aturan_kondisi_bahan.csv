@@ -1,0 +1,20 @@
+kondisi,tingkat,bahan_aktif,prioritas,alasan,hindari,kontraindikasi
+berminyak,-,niacinamide,1,Membantu mengatur produksi sebum dan memperkecil tampilan pori,minyak berat (coconut oil),
+berminyak,-,salicylic acid,2,BHA larut minyak sehingga mampu membersihkan pori dari dalam,,
+berminyak,-,zinc PCA,3,Menekan kilap berlebih pada T-zone,,
+kering,-,hyaluronic acid,1,Menarik dan mengikat air di lapisan atas kulit,alkohol denat kadar tinggi,
+kering,-,ceramide,2,Memperbaiki sawar kulit yang rusak sehingga air tidak mudah menguap,,
+kering,-,squalane,3,Emolien ringan yang mengunci kelembapan tanpa menyumbat pori,AHA/BHA kadar tinggi,
+kombinasi,-,niacinamide,1,Aman dipakai menyeluruh; menyeimbangkan area berminyak dan kering,,
+kombinasi,-,hyaluronic acid,2,Melembapkan area pipi tanpa menambah kilap di T-zone,,
+normal,-,niacinamide,2,Pemeliharaan; menjaga sawar kulit dan meratakan warna,,
+normal,-,sunscreen,1,Perlindungan harian adalah dasar dari semua jenis kulit,,
+jerawat,ringan,salicylic acid,1,Eksfoliasi dalam pori untuk komedo dan papula ringan,scrub butiran kasar,
+jerawat,ringan,niacinamide,2,Meredakan peradangan ringan dan bekas kemerahan,,
+jerawat,sedang,benzoyl peroxide,1,Antibakteri terhadap C. acnes pada lesi inflamasi,pemakaian bersama retinoid di waktu sama,
+jerawat,sedang,adapalene,2,Retinoid topikal yang mencegah penyumbatan folikel,,kehamilan
+jerawat,sedang,azelaic acid,3,Antiinflamasi sekaligus membantu bekas hitam pasca jerawat,,
+jerawat,berat,rujuk_dokter,1,Jerawat nodulokistik memerlukan penanganan medis; produk bebas tidak memadai,,swamedikasi isotretinoin
+komedo,-,salicylic acid,1,Melarutkan sumbatan keratin dan sebum di dalam pori,,
+komedo,-,retinol,2,Mempercepat pergantian sel sehingga pori tidak mudah tersumbat,,kehamilan
+semua,-,sunscreen,1,Wajib: tanpa tabir surya semua bahan aktif lain akan sia-sia,,

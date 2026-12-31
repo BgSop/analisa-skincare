@@ -1,0 +1,18 @@
+# ── Inti ───────────────────────────────────────────────
+numpy>=1.26
+pandas>=2.1
+opencv-python>=4.9
+Pillow>=10.2
+
+# ── Deteksi wajah & landmark ───────────────────────────
+mediapipe>=0.10.30
+
+# ── Antarmuka ──────────────────────────────────────────
+streamlit>=1.31
+
+# ── Deep learning (opsional, untuk Tahap 2) ────────────
+# Lepas tanda # bila sudah masuk ke pelatihan model CNN
+# torch>=2.2
+# torchvision>=0.17
+# scikit-learn>=1.4
+# matplotlib>=3.8
